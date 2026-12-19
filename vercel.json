@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/zetapulso", "destination": "/" },
+    { "source": "/zetapulso/", "destination": "/" },
+    { "source": "/zetapulso/:path*", "destination": "/:path*" }
+  ]
+}

@@ -36,14 +36,16 @@ export const SITE_INFO = {
   footerMeta: 'Zeta Estudio  /  Buenos Aires, Argentina  ·  Desde 1998',
 };
 
+const MEDIA_BASE = `${import.meta.env.BASE_URL}media`;
+
 export const HERO_MEDIA = {
-  coverImage: '/media/01_portada.jpg',
+  coverImage: `${MEDIA_BASE}/01_portada.jpg`,
   videoUrl: '',
   slotHint: 'Portada principal del Hero (horizontal 16:9)',
 };
 
 export const DIGITAL_FEATURE_MEDIA = {
-  coverImage: '/media/07_guitarrista.jpg',
+  coverImage: `${MEDIA_BASE}/07_guitarrista.jpg`,
   videoUrl: '',
   slotHint: 'Imagen o video "De tu habitación a otro planeta" (1:1)',
 };
@@ -57,8 +59,8 @@ export const MAIN_REEL: ReelItem = {
   category: 'Showreel',
   aspect: 'landscape',
   artworkTheme: 'hero',
-  coverImage: '/media/01_portada.jpg',
-  videoUrl: '/media/reel1.mp4',
+  coverImage: `${MEDIA_BASE}/01_portada.jpg`,
+  videoUrl: `${MEDIA_BASE}/reel1.mp4`,
   slotHint: 'Reel principal de Zeta Pulso (horizontal 16:9)',
 };
 
@@ -71,8 +73,8 @@ export const PRODUCTION_CARDS: ReelItem[] = [
     category: 'Locaciones digitales',
     aspect: 'portrait',
     artworkTheme: 'sets',
-    coverImage: '/media/02_sets.jpg',
-    videoUrl: '/media/alquiler-sets.mp4',
+    coverImage: `${MEDIA_BASE}/02_sets.jpg`,
+    videoUrl: `${MEDIA_BASE}/alquiler-sets.mp4`,
     slotHint: 'Card 1 · Alquiler de sets (vertical 9:16)',
   },
   {
@@ -83,8 +85,8 @@ export const PRODUCTION_CARDS: ReelItem[] = [
     category: 'Óptica e iluminación',
     aspect: 'portrait',
     artworkTheme: 'equipos',
-    coverImage: '/media/03_equipos.jpg',
-    videoUrl: '/media/alquiler-equipos.mp4',
+    coverImage: `${MEDIA_BASE}/03_equipos.jpg`,
+    videoUrl: `${MEDIA_BASE}/alquiler-equipos.mp4`,
     slotHint: 'Card 2 · Alquiler de equipos (vertical 9:16)',
   },
   {
@@ -95,8 +97,8 @@ export const PRODUCTION_CARDS: ReelItem[] = [
     category: 'Multitudes digitales',
     aspect: 'portrait',
     artworkTheme: 'extras',
-    coverImage: '/media/04_extras.jpg',
-    videoUrl: '/media/contratacion-extras.mp4',
+    coverImage: `${MEDIA_BASE}/04_extras.jpg`,
+    videoUrl: `${MEDIA_BASE}/contratacion-extras.mp4`,
     slotHint: 'Card 3 · Contratación de extras (vertical 9:16)',
   },
   {
@@ -107,8 +109,8 @@ export const PRODUCTION_CARDS: ReelItem[] = [
     category: 'Dirección de arte',
     aspect: 'portrait',
     artworkTheme: 'outfits',
-    coverImage: '/media/05_outfits.jpg',
-    videoUrl: '/media/outfits-accesorios.mp4',
+    coverImage: `${MEDIA_BASE}/05_outfits.jpg`,
+    videoUrl: `${MEDIA_BASE}/outfits-accesorios.mp4`,
     slotHint: 'Card 4 · Outfits y accesorios (vertical 9:16)',
   },
   {
@@ -119,8 +121,8 @@ export const PRODUCTION_CARDS: ReelItem[] = [
     category: 'Escenografía IA',
     aspect: 'portrait',
     artworkTheme: 'escenario',
-    coverImage: '/media/06_escenario.jpg',
-    videoUrl: '/media/generamos-escenario.mp4',
+    coverImage: `${MEDIA_BASE}/06_escenario.jpg`,
+    videoUrl: `${MEDIA_BASE}/generamos-escenario.mp4`,
     slotHint: 'Card 5 · Generamos tu escenario (vertical 9:16)',
   },
 ];
