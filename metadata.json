@@ -1,0 +1,6 @@
+{
+  "name": "ZetaPulso",
+  "description": "Videoclips con inteligencia artificial, avances y reels para artistas y bandas. Una división de Zeta Estudio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
